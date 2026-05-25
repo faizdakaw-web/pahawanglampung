@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pahawang Island — Surga Tersembunyi di Lampung</title>
+  <meta name="description" content="Jelajahi keindahan Pulau Pahawang — surga bahari di Teluk Lampung dengan terumbu karang, air jernih, dan pantai pasir putih yang memukau."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="preload">
+  <div class="pre-title">Pahawang</div>
+  <div class="pre-bar"></div>
+  <div class="pre-sub">Surga Tersembunyi · Lampung · Indonesia</div>
+  <div class="pre-pct" id="pctNum">0</div>
+</div>
+
+<div id="cur"></div>
+<div id="cur2"></div>
+
+<nav id="nav">
+  <a href="#hero" class="logo">
+    Pahawang
+    <em>Pulau Surga · Lampung</em>
+  </a>
+  <div class="nav-links">
+    <a href="#about">Tentang</a>
+    <a href="#gallery">Galeri</a>
+    <a href="#exp">Aktivitas</a>
+    <a href="#loc">Lokasi</a>
+    <a href="#tips">Tips</a>
+    <a href="#cta" class="nav-btn">Rencanakan Trip</a>
+  </div>
+  <button class="ham" id="ham" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<section id="hero">
+  <div class="hero-bg" id="heroBg">
+    <div class="hbg-cell"><img src="assets/foto1.jpg" alt="Pantai tropis"/></div>
+    <div class="hbg-cell"><img src="assets/foto2.jpg" alt="Laut biru jernih"/></div>
+    <div class="hbg-cell"><img src="assets/foto3.jpg" alt="Pantai pasir putih"/></div>
+    <div class="hbg-cell"><img src="assets/foto4.jpg" alt="Karang laut"/></div>
+    <div class="hbg-cell"><img src="assets/foto5.jpg" alt="Snorkeling"/></div>
+    <div class="hbg-cell"><img src="assets/foto6.jpg" alt="Pulau tropis"/></div>
+    <div class="hbg-cell"><img src="assets/foto7.jpg" alt="Air laut turquoise"/></div>
+    <div class="hbg-cell"><img src="assets/foto8.jpg" alt="Pantai indah"/></div>
+    <div class="hbg-cell"><img src="assets/foto9.jpg" alt="Sunset pantai"/></div>
+    <div class="hbg-cell"><img src="assets/foto10.jpg" alt="Ombak pantai"/></div>
+    <div class="hbg-cell"><img src="assets/foto11.jpg" alt="Pulau indah"/></div>
+    <div class="hbg-cell"><img src="assets/foto12.jpg" alt="Lautan biru"/></div>
+  </div>
+
+  <div class="hero-veil"></div>
+  <div class="hero-veil-side"></div>
+
+  <div class="hero-body">
+    <div class="hero-eyebrow">Pesona Alam Lampung</div>
+    <h1 class="hero-h1">
+      Surga Tersembunyi
+      <span>Pulau Pahawang</span>
+    </h1>
+    <p class="hero-sub">
+      Di sini, laut berbicara dalam kejernihan yang memesona,
+      karang menari dalam warna-warni kehidupan, dan waktu
+      pun melambat untuk setiap jiwa yang hadir.
+    </p>
+    <div class="hero-ctas">
+      <a href="#exp" class="btn-fill">Mulai Jelajahi</a>
+      <a href="#gallery" class="btn-ghost">Lihat Galeri</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hstat">
+      <strong>30'</strong>
+      <small>Menit dari Dermaga</small>
+    </div>
+    <div class="hstat">
+      <strong>50+</strong>
+      <small>Spesies Ikan</small>
+    </div>
+    <div class="hstat">
+      <strong>4.9★</strong>
+      <small>Rating Wisatawan</small>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item"><span class="marquee-dot"></span>Snorkeling Paradise</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Terumbu Karang Eksotis</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Pasir Putih Memukau</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Sunset Spektakuler</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Island Hopping</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Teluk Lampung</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Bawah Laut Memesona</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Ekosistem Terjaga</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Snorkeling Paradise</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Terumbu Karang Eksotis</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Pasir Putih Memukau</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Sunset Spektakuler</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Island Hopping</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Teluk Lampung</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Bawah Laut Memesona</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Ekosistem Terjaga</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="about-imgs sr-l">
+    <img src="assets/foto13.jpg" alt="Pantai Pahawang" class="about-main"/>
+    <img src="assets/foto14.jpg" alt="Snorkeling Pahawang" class="about-float"/>
+    <div class="about-tag">
+      <b>★</b>
+      <span>Top Destinasi Lampung</span>
+    </div>
+  </div>
+
+  <div class="about-text sr-r">
+    <span class="s-label">Mengenal Pahawang</span>
+    <h2 class="s-title">Kepingan Surga<br/>di <em>Teluk Lampung</em></h2>
+    <p class="s-body" style="margin-top:1.5rem;">
+      Pulau Pahawang adalah permata bahari di Kabupaten Pesawaran, Lampung Selatan,
+      yang menyimpan kekayaan alam luar biasa. Air laut jernih bagaikan kristal,
+      terumbu karang warna-warni yang masih terjaga, dan pesona bawah laut yang
+      membuat siapapun enggan meninggalkannya.
+    </p>
+    <p class="s-body" style="margin-top:1rem;">
+      Hanya 30–45 menit dari Dermaga Ketapang, Pahawang menawarkan pengalaman
+      wisata bahari autentik yang lengkap — dari snorkeling, diving, island hopping,
+      hingga menikmati senja emas di tepi pantai yang tenang.
+    </p>
+
+    <div class="about-kv stg">
+      <div class="kv-item">
+        <div class="kv-num" data-target="30">0</div>
+        <div class="kv-lbl">Menit Penyebrangan</div>
+      </div>
+      <div class="kv-item">
+        <div class="kv-num" data-target="50">0</div>
+        <div class="kv-lbl">Spesies Ikan</div>
+      </div>
+      <div class="kv-item">
+        <div class="kv-num" data-target="12">0</div>
+        <div class="kv-lbl">Spot Snorkeling</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="gallery-hdr sr">
+    <span class="s-label">Galeri Foto</span>
+    <h2 class="s-title">Keindahan yang Tak<br/>Cukup Kata-kata</h2>
+  </div>
+
+  <div class="gallery-mosaic stg" id="galleryMosaic">
+    <div class="gm" data-n="01" data-cap="Panorama Pahawang">
+      <img src="assets/foto1.jpg" alt="Panorama Pahawang" loading="lazy"/>
+      <div class="gm-cap"><span>Panorama Pahawang</span></div>
+    </div>
+    <div class="gm" data-n="02" data-cap="Lautan Biru Jernih">
+      <img src="assets/foto2.jpg" alt="Lautan Biru" loading="lazy"/>
+      <div class="gm-cap"><span>Lautan Biru Jernih</span></div>
+    </div>
+    <div class="gm" data-n="03" data-cap="Sunset Indah">
+      <img src="assets/foto3.jpg" alt="Sunset" loading="lazy"/>
+      <div class="gm-cap"><span>Golden Sunset</span></div>
+    </div>
+    <div class="gm" data-n="04" data-cap="Snorkeling Paradise">
+      <img src="assets/foto4.jpg" alt="Snorkeling" loading="lazy"/>
+      <div class="gm-cap"><span>Snorkeling Paradise</span></div>
+    </div>
+    <div class="gm" data-n="05" data-cap="Pulau Tropis">
+      <img src="assets/foto5.jpg" alt="Pulau Tropis" loading="lazy"/>
+      <div class="gm-cap"><span>Pulau Tropis</span></div>
+    </div>
+    <div class="gm" data-n="06" data-cap="Pasir Putih">
+      <img src="assets/foto6.jpg" alt="Pantai Pasir Putih" loading="lazy"/>
+      <div class="gm-cap"><span>Pasir Putih Membentang</span></div>
+    </div>
+    <div class="gm" data-n="07" data-cap="Air Turquoise">
+      <img src="assets/foto7.jpg" alt="Air Turquoise" loading="lazy"/>
+      <div class="gm-cap"><span>Air Turquoise Memesona</span></div>
+    </div>
+    <div class="gm" data-n="08" data-cap="Karang Warna-warni">
+      <img src="assets/foto8.jpg" alt="Karang" loading="lazy"/>
+      <div class="gm-cap"><span>Karang Warna-warni</span></div>
+    </div>
+    <div class="gm" data-n="09" data-cap="Ketenangan Pantai">
+      <img src="assets/foto9.jpg" alt="Ketenangan" loading="lazy"/>
+      <div class="gm-cap"><span>Ketenangan Abadi</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="exp">
+  <div class="exp-hdr">
+    <div class="sr-l">
+      <span class="s-label">Aktivitas &amp; Pengalaman</span>
+      <h2 class="s-title">Petualangan yang<br/><em>Tak Terlupakan</em></h2>
+    </div>
+    <p class="s-body sr-r" style="max-width:300px;text-align:right;font-style:italic;">
+      Setiap sudut Pahawang menyimpan kisah tersendiri yang siap untuk Anda jalani.
+    </p>
+  </div>
+
+  <div class="exp-grid stg">
+    <div class="ec">
+      <img src="assets/foto14.jpg" alt="Snorkeling" loading="lazy"/>
+      <div class="ec-layer">
+        <div class="ec-idx">01</div>
+        <h3 class="ec-name">Snorkeling &amp; Diving</h3>
+        <p class="ec-desc">Selami keindahan bawah laut Pahawang yang kaya terumbu karang dan ratusan spesies ikan tropis warna-warni yang memukau.</p>
+        <span class="ec-pill">Olahraga Air</span>
+      </div>
+    </div>
+    <div class="ec">
+      <img src="assets/foto11.jpg" alt="Island Hopping" loading="lazy"/>
+      <div class="ec-layer">
+        <div class="ec-idx">02</div>
+        <h3 class="ec-name">Island Hopping</h3>
+        <p class="ec-desc">Kunjungi Pahawang Kecil, Pulau Kelagian, dan pulau-pulau tersembunyi di sekitarnya dalam satu perjalanan yang epik.</p>
+        <span class="ec-pill">Eksplorasi</span>
+      </div>
+    </div>
+    <div class="ec">
+      <img src="assets/foto13.jpg" alt="Sunset" loading="lazy"/>
+      <div class="ec-layer">
+        <div class="ec-idx">03</div>
+        <h3 class="ec-name">Sunset &amp; Stargazing</h3>
+        <p class="ec-desc">Saksikan langit sore yang berubah menjadi kanvas emas dan merah membara, lalu nikmati ribuan bintang di malam yang sunyi.</p>
+        <span class="ec-pill">Relaksasi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="photo-band" id="band1">
+  <img src="assets/foto13.jpg" alt="Keindahan Pahawang" id="band1img"/>
+  <div class="band-tint"></div>
+  <div class="band-text sr">
+    <h3>Alam yang Belum<br/>Terjamah Sepenuhnya</h3>
+    <p>Ekosistem laut Pahawang masih terjaga keasliannya — sebuah anugerah alam yang harus kita lindungi bersama.</p>
+  </div>
+</div>
+
+<section id="quote-sect">
+  <blockquote class="quote-big sr">
+    "Pahawang bukan sekadar destinasi — ia adalah pertemuan antara jiwa yang haus ketenangan dengan lautan yang tak pernah lelah memberi keindahan."
+  </blockquote>
+  <cite class="quote-attr sr">— Pesona Indonesia, Kementerian Pariwisata</cite>
+</section>
+
+<section id="loc">
+  <div class="loc-visual sr-l">
+    <img src="assets/foto4.jpg" alt="Lokasi Pahawang" class="loc-img" loading="lazy"/>
+    <div class="loc-badge">
+      <div class="loc-pin">📍</div>
+      <div class="loc-badge-text">
+        <strong>Pulau Pahawang</strong>
+        <span>Kab. Pesawaran, Lampung Selatan</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc-info sr-r">
+    <span class="s-label">Cara Menuju Pahawang</span>
+    <h2 class="s-title" style="margin-bottom:2.5rem;">Lokasi &amp;<br/>Panduan Akses</h2>
+
+    <div class="loc-row">
+      <div class="loc-icon">📍</div>
+      <div>
+        <b>Kabupaten Pesawaran, Lampung</b>
+        <p>Desa Pulau Pahawang, Kec. Punduh Pidada — berada di perairan Teluk Lampung yang tenang.</p>
+      </div>
+    </div>
+    <div class="loc-row">
+      <div class="loc-icon">🚗</div>
+      <div>
+        <b>Dari Bandar Lampung</b>
+        <p>±2 jam perjalanan darat menuju Dermaga Ketapang, kemudian naik perahu motor 30–45 menit.</p>
+      </div>
+    </div>
+    <div class="loc-row">
+      <div class="loc-icon">✈️</div>
+      <div>
+        <b>Dari Bandara Radin Inten II</b>
+        <p>±2,5 jam via jalan Trans-Sumatera. Tersedia jasa travel lokal dan ojek online dari bandara.</p>
+      </div>
+    </div>
+    <div class="loc-row">
+      <div class="loc-icon">🕗</div>
+      <div>
+        <b>Waktu Terbaik Berkunjung</b>
+        <p>April–Oktober (musim kemarau). Visibilitas bawah laut optimal, ombak tenang, dan langit cerah.</p>
+      </div>
+    </div>
+    <div class="loc-row">
+      <div class="loc-icon">⛵</div>
+      <div>
+        <b>Transportasi Laut</b>
+        <p>Perahu nelayan &amp; speedboat tersedia di Dermaga Ketapang. Sewa perahu Rp 250.000–500.000 / trip.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="photo-band" id="band2">
+  <img src="assets/foto1.jpg" alt="Lautan Pahawang" id="band2img"/>
+  <div class="band-tint"></div>
+  <div class="band-text sr">
+    <h3>Biru yang Membuat<br/>Kamu Ingin Kembali</h3>
+    <p>Sekali Anda menyentuh laut Pahawang, hati selalu rindu untuk kembali.</p>
+  </div>
+</div>
+
+<section id="tips">
+  <div class="tips-in">
+    <div class="tips-hdr sr">
+      <span class="s-label">Persiapan Perjalanan</span>
+      <h2 class="s-title">Tips &amp; Panduan<br/>untuk Wisatawan</h2>
+    </div>
+    <div class="tips-cards stg">
+      <div class="tip">
+        <span class="tip-ic">🌊</span>
+        <h3 class="tip-name">Perlengkapan Snorkeling</h3>
+        <p class="tip-txt">Bawa atau sewa masker snorkel, fin, dan pelampung. Gunakan rashguard untuk perlindungan UV dan hindari sentuhan karang.</p>
+      </div>
+      <div class="tip">
+        <span class="tip-ic">🌿</span>
+        <h3 class="tip-name">Jaga Kelestarian</h3>
+        <p class="tip-txt">Jangan menyentuh atau menginjak terumbu karang. Bawa kantong sampah sendiri dan hormati ekosistem laut Pahawang.</p>
+      </div>
+      <div class="tip">
+        <span class="tip-ic">📸</span>
+        <h3 class="tip-name">Dokumentasi Terbaik</h3>
+        <p class="tip-txt">Bawa kamera underwater atau GoPro. Golden hour terbaik: 06.00–08.00 dan 16.30–18.30.</p>
+      </div>
+      <div class="tip">
+        <span class="tip-ic">🏕️</span>
+        <h3 class="tip-name">Menginap di Pulau</h3>
+        <p class="tip-txt">Tersedia homestay mulai Rp 150.000/malam. Booking lebih awal untuk libur akhir pekan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <img src="assets/foto2.jpg" alt="Pantai Pahawang" loading="lazy"/>
+  <div class="cta-body sr">
+    <span class="s-label" style="justify-content:center;margin-bottom:1.2rem;">Mulai Petualanganmu</span>
+    <h2 class="s-title">Siap Merasakan<br/>Keajaiban <em>Pahawang</em>?</h2>
+    <p>Jangan tunda lagi. Laut Pahawang menantimu dengan kejernihan, ketenangan, dan kenangan yang tak pernah pudar.</p>
+    <div class="cta-btns">
+      <a href="#about" class="btn-fill">Rencanakan Sekarang</a>
+      <a href="#gallery" class="btn-ghost">Lihat Galeri</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-in">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <a href="#hero" class="logo" style="margin-bottom:1.2rem;display:inline-flex;">
+          Pahawang
+          <em>Pulau Surga · Lampung</em>
+        </a>
+        <p>Destinasi wisata bahari terbaik di Lampung yang menawarkan keindahan alam autentik dan pengalaman tak terlupakan.</p>
+        <div class="socials">
+          <a href="#" class="soc">📸</a>
+          <a href="#" class="soc">🎬</a>
+          <a href="#" class="soc">💬</a>
+          <a href="#" class="soc">🌐</a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h4>Destinasi</h4>
+        <ul>
+          <li><a href="#about">Pulau Pahawang</a></li>
+          <li><a href="#">Pahawang Kecil</a></li>
+          <li><a href="#">Pulau Kelagian</a></li>
+          <li><a href="#">Tanjung Putus</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Aktivitas</h4>
+        <ul>
+          <li><a href="#exp">Snorkeling</a></li>
+          <li><a href="#exp">Scuba Diving</a></li>
+          <li><a href="#exp">Island Hopping</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Informasi</h4>
+        <ul>
+          <li><a href="#loc">Cara Ke Sana</a></li>
+          <li><a href="#tips">Tips Wisata</a></li>
+          <li><a href="#gallery">Galeri Foto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <p>© 2026 <span>Pahawang Island</span> — Lampung, Indonesia. All rights reserved.</p>
+      <p>Made with <span class="ft-heart">♥</span> for the beauty of <span>Pahawang</span></p>
+    </div>
+  </div>
+</footer>
+
+<div id="lb">
+  <button id="lb-close">✕</button>
+  <button class="lb-nav" id="lb-prev">‹</button>
+  <img id="lbImg" src="" alt=""/>
+  <button class="lb-nav" id="lb-next">›</button>
+  <div class="lb-counter" id="lbCount"></div>
+</div>
+
+<script>
+(function(){
+  /* ── Preloader count-up ── */
+  const pctEl = document.getElementById('pctNum');
+  const preEl = document.getElementById('preload');
+  let pct = 0, done = false;
+  const tick = setInterval(() => {
+    pct += Math.random() * 18 | 0;
+    if(pct >= 100){ pct = 100; clearInterval(tick); }
+    pctEl.textContent = pct;
+    if(pct === 100 && !done){
+      done = true;
+      setTimeout(() => preEl.classList.add('gone'), 400);
+    }
+  }, 120);
+  window.addEventListener('load', () => {
+    pct = 100; pctEl.textContent = 100;
+    clearInterval(tick);
+    setTimeout(() => preEl.classList.add('gone'), 300);
+  });
+
+  /* ── Cursor ── */
+  const c = document.getElementById('cur');
+  const c2 = document.getElementById('cur2');
+  let mx=0, my=0, fx=0, fy=0;
+  document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; c.style.left=mx+'px'; c.style.top=my+'px'; });
+  (function anim(){
+    fx += (mx-fx)*.12; fy += (my-fy)*.12;
+    c2.style.left=fx+'px'; c2.style.top=fy+'px';
+    requestAnimationFrame(anim);
+  })();
+  document.querySelectorAll('a,button,.gm,.ec,.tip,.hbg-cell').forEach(el=>{
+    el.addEventListener('mouseenter',()=>document.body.classList.add('hov'));
+    el.addEventListener('mouseleave',()=>document.body.classList.remove('hov'));
+  });
+
+  /* ── Nav stick ── */
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll',()=> nav.classList.toggle('stuck', window.scrollY > 60), {passive:true});
+
+  /* ── Hero mosaic effect ── */
+  setTimeout(() => {
+    document.querySelectorAll('.hbg-cell').forEach(c => c.classList.add('active'));
+  }, 800);
+
+  /* ── Scroll Reveal ── */
+  const obs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting) e.target.classList.add('in');
+    });
+  },{threshold:.12});
+  document.querySelectorAll('.sr,.sr-l,.sr-r,.stg').forEach(el=>obs.observe(el));
+
+  /* ── Count-up numbers ── */
+  const numObs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting || e.target.dataset.done) return;
+      e.target.dataset.done = '1';
+      const target = +e.target.dataset.target;
+      const suffix = e.target.dataset.suffix || (target>10?'+':'');
+      let n=0, start;
+      const step = ts => {
+        if(!start) start=ts;
+        const p = Math.min((ts-start)/1500,1);
+        const ease = 1-Math.pow(1-p,3);
+        n = Math.floor(ease*target);
+        e.target.textContent = n + suffix;
+        if(p<1) requestAnimationFrame(step);
+        else e.target.textContent = target + suffix;
+      };
+      requestAnimationFrame(step);
+    });
+  },{threshold:.5});
+  document.querySelectorAll('[data-target]').forEach(el=>{
+    el.dataset.suffix = el.dataset.target > 10 ? '+' : "'";
+    numObs.observe(el);
+  });
+
+  /* ── Parallax bands ── */
+  const band1img = document.getElementById('band1img');
+  const band2img = document.getElementById('band2img');
+  const band1 = document.getElementById('band1');
+  const band2 = document.getElementById('band2');
+  function parallax(){
+    const sy = window.scrollY;
+    [band1, band2].forEach((b, i) => {
+      const img = i===0 ? band1img : band2img;
+      const rect = b.getBoundingClientRect();
+      if(rect.top < window.innerHeight && rect.bottom > 0){
+        const progress = (window.innerHeight - rect.top) / (window.innerHeight + b.offsetHeight);
+        img.style.transform = `translateY(${(progress - 0.5) * -18}%)`;
+      }
+    });
+  }
+  window.addEventListener('scroll', parallax, {passive:true});
+
+  /* ── Gallery Lightbox ── */
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const lbClose = document.getElementById('lb-close');
+  const lbCount = document.getElementById('lbCount');
+  const lbPrev = document.getElementById('lb-prev');
+  const lbNext = document.getElementById('lb-next');
+  const gmItems = [...document.querySelectorAll('.gm')];
+  let lbIdx = 0;
+
+  function openLb(idx){
+    lbIdx = idx;
+    const img = gmItems[idx].querySelector('img');
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lbCount.textContent = (idx+1) + ' / ' + gmItems.length;
+    lb.classList.add('on');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLb(){ lb.classList.remove('on'); document.body.style.overflow = ''; }
+  function prevLb(){ openLb((lbIdx - 1 + gmItems.length) % gmItems.length); }
+  function nextLb(){ openLb((lbIdx + 1) % gmItems.length); }
+
+  gmItems.forEach((el, i) => el.addEventListener('click', ()=> openLb(i)));
+  lbClose.addEventListener('click', closeLb);
+  lbPrev.addEventListener('click', prevLb);
+  lbNext.addEventListener('click', nextLb);
+  lb.addEventListener('click', e => { if(e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => {
+    if(!lb.classList.contains('on')) return;
+    if(e.key === 'Escape') closeLb();
+    if(e.key === 'ArrowLeft') prevLb();
+    if(e.key === 'ArrowRight') nextLb();
+  });
+
+  /* ── Smooth active-class on nav links ── */
+  const sections = document.querySelectorAll('section[id], div.photo-band[id]');
+  const secObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        document.querySelectorAll('.nav-links a').forEach(a => {
+          a.style.color = a.getAttribute('href') === '#'+e.target.id ? 'var(--cream)' : '';
+        });
+      }
+    });
+  }, {threshold:.4});
+  sections.forEach(s => secObs.observe(s));
+})();
+</script>
+</body>
+</html>
